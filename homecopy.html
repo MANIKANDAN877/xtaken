@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xtaken</title>
+    <link rel="stylesheet" href="./homecopystyle.css">
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+            padding-top: 60px; /* For header offset */
+        }
+
+        /* Header Styling */
+        .header {
+            background-color: #343a40;
+            padding: 15px 0;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-left: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 20px;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ff4081;
+            text-shadow: 0 0 5px #ff4081, 0 0 10px #ff4081;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('./hero-bg.jpg') no-repeat center center/cover;
+            padding: 120px 0;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .cta {
+            background-color: #ff4081;
+            padding: 12px 40px;
+            color: white;
+            font-size: 1.1rem;
+            text-decoration: none;
+            border-radius: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .cta:hover {
+            background-color: #d81b60;
+            transform: scale(1.1);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 50px 0;
+            background-color: #fff;
+        }
+
+        .services h3 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .service-cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #fff;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .card h1 {
+            text-align: center;
+            padding: 20px;
+            font-size: 1.5rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 50px 0;
+            background-color: #f0f0f0;
+            text-align: center;
+        }
+
+        .about h3 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 800px;
+        }
+
+        /* Footer Section */
+        .footer {
+            background-color: #343a40;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .footer .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+
+        .footer .footer-links a:hover {
+            color: #ff4081;
+        }
+
+        .footer-contact p,
+        .footer-address p {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-contact a,
+        .footer-address a {
+            color: #ff4081;
+            text-decoration: none;
+        }
+
+        .footer-contact a:hover,
+        .footer-address a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Xtaken</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>"Xtaken: Bringing Your Documents to Life."</h2>
+            <p>At Xtaken, we provide fast, reliable, and professional Xerox and document management solutions for everyone.</p>
+            <a href="#services" class="cta">Explore Services</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h3>Our Services</h3>
+            <div class="service-cards">
+                <div class="card">
+                    <img src="./singlepage1.jpg" alt="Single Side">
+                    <a href="./firstindex.html"><h1>Single Side</h1></a>
+                </div>
+                <div class="card">
+                    <img src="./doubleside2.jpg" alt="Double Side">
+                    <a href="./caldouble.html"><h1>Double Side</h1></a>
+                </div>
+                <div class="card">
+                    <img src="./singe page two side.jpg" alt="Single Side Two Pages">
+                    <a href="./firstindex.html"><h1>Single Side Two Pages</h1></a>
+                </div>
+                <div class="card">
+                    <img src="./double side two pages.jpg" alt="Double Side Two Page">
+                    <a href="./caldouble.html"><h1>Double Side Two Page</h1></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h3>About Xtaken</h3>
+            <p>Xtaken is dedicated to providing exceptional document solutions to individuals and businesses alike. Whether you need photocopying, printing, or other document management services, we are here to help you every step of the way.</p>
+        </div>
+    </section>
+
+    <footer id="footer" class="footer">
+        <div class="container">
+            <p>&copy; 2025 Xtaken. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+            <div class="footer-contact">
+                <p>Contact Us:</p>
+                <p>Email: <a href="mailto:sarathrahul080@gmail.com">sarathrahul080@gmail.com</a></p>
+                <p>Phone: <a href="tel:+918940530275">8940530275</a></p>
+            </div>
+            <div class="footer-address">
+                <p>Address: Thuckalay, Kanyakumari</p>
+                <p>Country: India</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
